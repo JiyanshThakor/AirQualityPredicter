@@ -2,8 +2,7 @@
 
 **High-performance PM2.5 forecasting across 11 million rows of Indian Air Quality data using HistGradientBoostingRegressor.**
 
-[![Accuracy](https://img.shields.io/badge/Accuracy-93.17.1%25-brightgreen)](https://www.kaggle.com/datasets/abhisheksjha/time-series-air-quality-data-of-india-2010-2023)
-[![Dataset](self-link)](https://www.kaggle.com/datasets/abhisheksjha/time-series-air-quality-data-of-india-2010-2023)
+[![Accuracy](https://img.shields.io/badge/Accuracy-93.17%25-brightgreen)](https://www.kaggle.com/datasets/abhisheksjha/time-series-air-quality-data-of-india-2010-2023)
 [![Python](https://img.shields.io/badge/Python-3.13-orange)](https://www.python.org/)
 
 ## 📌 Results
